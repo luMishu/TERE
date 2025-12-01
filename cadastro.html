@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="css/cadastro.css">
+</head>
+
+<body>
+  <div class="box">
+    <h2>Criar Conta</h2>
+
+    <form id="formCadastro">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="email" id="email" placeholder="Seu email" required>
+      <input type="password" id="senha" placeholder="Crie uma senha" required>
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <p>Já tem conta? <a href="login.html">Entrar</a></p>
+  </div>
+
+  <script>
+    document.querySelector("#formCadastro").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const nome = document.querySelector("#nome").value;
+      const email = document.querySelector("#email").value;
+      const senha = document.querySelector("#senha").value;
+
+      const resp = await fetch("/cadastro", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ nome, email, senha })
+      });
+
+      const data = await resp.json();
+      alert(data.message || data.error);
+    });
+  </script>
+</body>
+</html>

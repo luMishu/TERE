@@ -76,3 +76,26 @@ botaoLeitura.addEventListener("click", () => {
         }
     }
 });
+// ----------------------------
+// FILTRO DE PRODUTOS (Hick)
+// ----------------------------
+document.addEventListener("DOMContentLoaded", () => {
+    const botoesFiltro = document.querySelectorAll(".filtros button");
+    const produtos = document.querySelectorAll(".catalogo .produto");
+
+    botoesFiltro.forEach(botao => {
+        botao.addEventListener("click", () => {
+            const filtro = botao.getAttribute("data-filtro");
+
+            produtos.forEach(produto => {
+                if (filtro === "todos") {
+                    produto.style.display = "block";
+                } else if (produto.classList.contains(filtro)) {
+                    produto.style.display = "block";
+                } else {
+                    produto.style.display = "none";
+                }
+            });
+        });
+    });
+});

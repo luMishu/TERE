@@ -1,0 +1,77 @@
+:root {
+    --verde-terere: #2ecc71;
+    --verde-escuro: #27ae60;
+    --preto-fundo: #0f0f0f;
+    --cinza-escuro: #1a1a1a;
+    --cinza-texto: #dcdcdc;
+    --branco: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--preto-fundo);
+    color: var(--cinza-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CAIXA DE LOGIN / CADASTRO */
+.box {
+    background: var(--cinza-escuro);
+    width: 350px;
+    padding: 2rem;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.9);
+    text-align: center;
+}
+
+.box h2 {
+    color: var(--verde-terere);
+    margin-bottom: 1rem;
+}
+
+/* INPUTS */
+.box input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    margin: 10px 0;
+    border-radius: 12px;
+    background: #111;
+    color: var(--cinza-texto);
+    outline: none;
+}
+
+/* BOTÕES */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 1rem;
+    border: none;
+    border-radius: 25px;
+    background: var(--verde-terere);
+    color: var(--branco);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: var(--verde-escuro);
+    transform: scale(1.05);
+}
+
+/* LINK */
+.box a {
+    color: var(--verde-terere);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.box a:hover {
+    color: var(--verde-escuro);
+}

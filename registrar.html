@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Produto | 40 GRAUS TERES E CIA</title>
+    <link rel="icon" href="assents/logo.png">
+    <link rel="stylesheet" href="css/carrinho.css">
+    <link rel="stylesheet" href="css/registrar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="cabecalho">
+    <div class="logo">
+        <img src="assents/logo.png" alt="Logo 40 Graus Teres e Cia">
+        <h1>40 GRAUS TERES E CIA</h1>
+    </div>
+
+    <nav class="cabecalho_menu">
+        <a href="index.html">Início</a>
+        <a href="vendas.html">Produtos</a>
+        <a href="registrar.html">Registrar Produto</a>
+        <a class="botao-whats" href="https://wa.me/556581339962" target="_blank">WhatsApp</a>
+    </nav>
+</header>
+
+<section class="titulo">
+    <h2>Registrar Novo Produto</h2>
+    <p>Adicione um item ao catálogo oficial</p>
+</section>
+
+<section class="form-card">
+    <form id="form-produto" class="formulario">
+
+        <label>Nome do Produto</label>
+        <input type="text" id="nome" required>
+
+        <label for="preco">Preço</label>
+        <div class="form-group">
+            <input type="text" id="preco" class="input-preco" placeholder="R$ 0,00" required>
+        </div>
+
+        <label>Categoria</label>
+        <select id="categoria">
+            <option value="ervas">Ervas</option>
+            <option value="acessorios">Acessórios</option>
+            <option value="kits">Kits</option>
+        </select>
+
+        <label>Descrição</label>
+        <textarea id="descricao"></textarea>
+
+        <label>URL da Imagem</label>
+        <input type="url" id="imagem">
+
+        <button type="submit" class="botao-cadastrar">Cadastrar Produto</button>
+    </form>
+</section>
+
+<footer class="rodape">
+    <p>&copy; 2025 40 GRAUS TERES E CIA — Todos os direitos reservados.</p>
+</footer>
+
+<script src="registrar.js"></script>
+
+</body>
+</html>

@@ -11,7 +11,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 
 body {
@@ -39,7 +39,7 @@ body {
 }
 
 .logo img {
-    width: 45px;
+    width: 60px;
 }
 
 .logo h1 {
@@ -152,7 +152,7 @@ body {
 .acessibilidade {
     position: fixed;
     bottom: 20px;
-    right: 20px;
+    left: 20px;
     z-index: 2000;
 }
 
@@ -182,4 +182,41 @@ body {
     .cabecalho_menu {
         margin-top: 1rem;
     }
+}
+.botao-whats {
+    background: var(--verde-terere);
+    color: var(--branco);
+    padding: 8px 18px;
+    border-radius: 25px;
+    margin-left: 1rem;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.botao-whats:hover {
+    background: var(--verde-escuro);
+    transform: scale(1.05);
+}
+.filtros {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2rem auto;
+    flex-wrap: wrap;
+}
+
+.filtros button {
+    background: var(--cinza-escuro);
+    color: var(--branco);
+    border: 1px solid var(--verde-terere);
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+    font-size: 1rem;
+}
+
+.filtros button:hover {
+    background: var(--verde-terere);
+    transform: scale(1.05);
 }

@@ -1,0 +1,237 @@
+:root {
+    --verde-terere: #2ecc71;
+    --verde-escuro: #27ae60;
+    --preto-fundo: #0f0f0f;
+    --cinza-escuro: #1a1a1a;
+    --cinza-texto: #dcdcdc;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: var(--preto-fundo);
+    color: var(--cinza-texto);
+}
+
+/* HEADER igual produtos */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--cinza-escuro);
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 60px;
+}
+
+.logo h1 {
+    color: var(--verde-terere);
+    font-size: 1.2rem;
+}
+
+.cabecalho_menu a {
+    color: var(--cinza-texto);
+    margin-left: 1.5rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.cabecalho_menu a:hover {
+    color: var(--verde-terere);
+}
+
+.botao-whats {
+    background: var(--verde-terere);
+    padding: 8px 18px;
+    border-radius: 25px;
+    color: var(--branco);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-whats:hover {
+    background: var(--verde-escuro);
+    transform: scale(1.05);
+}
+
+/* TÍTULO igual produtos */
+.titulo {
+    text-align: center;
+    padding: 3rem 1rem 1rem;
+}
+
+.titulo h2 {
+    color: var(--verde-terere);
+    font-size: 2rem;
+}
+
+.titulo p {
+    color: var(--cinza-texto);
+    margin-top: 0.5rem;
+}
+
+/* CARD DO FORMULÁRIO igual cards de produto */
+.form-card {
+    background: var(--cinza-escuro);
+    width: 90%;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.8);
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.formulario label {
+    color: var(--verde-terere);
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.formulario input,
+.formulario textarea,
+.formulario select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #222;
+    background: #0c0c0c;
+    color: var(--branco);
+    margin-bottom: 1rem;
+    transition: 0.3s;
+}
+
+.formulario input:hover,
+.formulario textarea:hover,
+.formulario select:hover {
+    border-color: var(--verde-terere);
+}
+
+.formulario input:focus,
+.formulario textarea:focus,
+.formulario select:focus {
+    border-color: var(--verde-terere);
+    outline: none;
+    box-shadow: 0 0 10px rgba(46,204,113,0.5);
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* botão igual ao botão de comprar */
+.botao-cadastrar {
+    background: var(--verde-terere);
+    color: var(--branco);
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-cadastrar:hover {
+    background: var(--verde-escuro);
+    transform: scale(1.05);
+}
+
+.rodape {
+    background: var(--cinza-escuro);
+    color: var(--cinza-texto);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    border-top: 1px solid #222;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.form-card {
+    max-width: 500px;
+    margin: 2rem auto;
+    background: var(--cinza-escuro);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.7);
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--branco);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #c7c7c7;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+.input-preco {
+    padding: 10px 14px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #c7c7c7;
+    outline: none;
+    transition: 0.2s;
+}
+
+.input-preco:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 2px #4a90e244;
+}
+
+.botao-cadastrar {
+    padding: 12px;
+    background: var(--verde-terere);
+    color: var(--branco);
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.botao-cadastrar:hover {
+    background: var(--verde-escuro);
+}
